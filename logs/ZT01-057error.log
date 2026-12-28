@@ -1,0 +1,22 @@
+  File "D:\Aptio_5.x_TOOLS_46_1\BuildTools\Source\Python\AutoGen\AutoGenWorker.py", line 91, in run
+    self._InfoLogger_agent.log(log_message.levelno,log_message.getMessage())
+Message: '`N: ]t\u026e:     d:\\zt01-057\\MdePkg\\Include\\IndustryStandard/Acpi60.h'
+Arguments: ()
+d:\zt01-057\AmiChipsetModulePkg\SB\SbInit\SbDxe.c(1755): error C2059: yk~: ')'
+d:\zt01-057\AmiChipsetModulePkg\SB\SbInit\SbDxe.c(1757): error C2059: yk~: 'if'
+d:\zt01-057\AmiChipsetModulePkg\SB\SbInit\SbDxe.c(1759): error C2059: yk~: 'else'
+d:\zt01-057\AmiChipsetModulePkg\SB\SbInit\SbDxe.c(1765): error C2059: yk~: '}'
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Program Files\Python311\Lib\logging\__init__.py", line 1113, in emit
+    stream.write(msg + self.terminator)
+UnicodeEncodeError: 'cp950' codec can't encode character '\u01e6' in position 109: illegal multibyte sequence
+Call stack:
+  File "C:\Program Files\Python311\Lib\threading.py", line 995, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Program Files\Python311\Lib\threading.py", line 1038, in _bootstrap_inner
+    self.run()
+  File "D:\Aptio_5.x_TOOLS_46_1\BuildTools\Source\Python\AutoGen\AutoGenWorker.py", line 91, in run
+    self._InfoLogger_agent.log(log_message.levelno,log_message.getMessage())
+Message: "d:\\zt01-057\\AmiChipsetModulePkg\\SB\\SbInit\\SbDxe.c(1928): warning C4013: 'ProgramIrqMaskTrigger' wq; ] extern \u01e6^"
+Arguments: ()

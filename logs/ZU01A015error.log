@@ -1,0 +1,12 @@
+注意: 包含檔案: d:\zu01a015\MdePkg\Include\Library/SmbusLib.h
+注意: 包含檔案:    d:\zu01a015\MdePkg\Include\Uefi/UefiGpt.h
+注意: 包含檔案:     d:\zu01a015\AmiCompatibilityPkg\Include\StatusCodes.h
+d:\zu01a015\AmiChipsetModulePkg\SB\SbInit\SbDxe.c(1767): error C2059: 語法錯誤: ')'
+注意: 包含檔案:            d:\zu01a015\MdePkg\Include\IndustryStandard/AcpiAml.h
+d:\zu01a015\AmiChipsetModulePkg\SB\SbInit\SbDxe.c(1769): error C2059: 語法錯誤: 'else'
+d:\zu01a015\AmiChipsetModulePkg\SB\SbInit\SbDxe.c(1775): error C2059: 語法錯誤: '}'
+d:\zu01a015\AmiChipsetModulePkg\SB\SbInit\SbDxe.c(1938): warning C4013: 'ProgramIrqMaskTrigger' 未定義; 假設 extern 傳回整數
+注意: 包含檔案:      d:\zu01a015\AmiCompatibilityPkg\Include\UefiHii.h
+注意: 包含檔案: d:\zu01a015\Intel\ClientOneSiliconPkg\Include\Register/HeciRegs.h
+注意: 包含檔案:       d:\zu01a015\MdePkg\Include\Protocol/HiiConfigAccess.h
+注意: 包含檔案:        d:\zu01a015\MdePkg\Include\Protocol/FormBrowser2.h

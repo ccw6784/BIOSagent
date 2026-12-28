@@ -1,0 +1,51 @@
+ {
+    "file": "d:\\zt01-057\\AmiChipsetModulePkg\\SB\\SbInit\\SbDxe.c",
+    "line": 1755,
+    "column": null,
+    "code": "C2059",
+    "message": "yk~: ')'",
+    "diagnostic_type": "error",
+    "tool": "cl.exe",
+    "original_message": "d:\\zt01-057\\AmiChipsetModulePkg\\SB\\SbInit\\SbDxe.c(1755): error C2059: yk~: ')'"
+  },
+  {
+    "file": "d:\\zt01-057\\AmiChipsetModulePkg\\SB\\SbInit\\SbDxe.c",
+    "line": 1757,
+    "column": null,
+    "code": "C2059",
+    "message": "yk~: 'if'",
+    "diagnostic_type": "error",
+    "tool": "cl.exe",
+    "original_message": "d:\\zt01-057\\AmiChipsetModulePkg\\SB\\SbInit\\SbDxe.c(1757): error C2059: yk~: 'if'"
+  },
+  {
+    "file": "d:\\zt01-057\\AmiChipsetModulePkg\\SB\\SbInit\\SbDxe.c",
+    "line": 1759,
+    "column": null,
+    "code": "C2059",
+    "message": "yk~: 'else'",
+    "diagnostic_type": "error",
+    "tool": "cl.exe",
+    "original_message": "d:\\zt01-057\\AmiChipsetModulePkg\\SB\\SbInit\\SbDxe.c(1759): error C2059: yk~: 'else'"
+  },
+  {
+    "file": "d:\\zt01-057\\AmiChipsetModulePkg\\SB\\SbInit\\SbDxe.c",
+    "line": 1765,
+    "column": null,
+    "code": "C2059",
+    "message": "yk~: '}'",
+    "diagnostic_type": "error",
+    "tool": "cl.exe",
+    "original_message": "d:\\zt01-057\\AmiChipsetModulePkg\\SB\\SbInit\\SbDxe.c(1765): error C2059: yk~: '}'"
+  },
+  {
+    "file": "Message: \"d:\\\\zt01-057\\\\AmiChipsetModulePkg\\\\SB\\\\SbInit\\\\SbDxe.c",
+    "line": 1928,
+    "column": null,
+    "code": "C4013",
+    "message": "'ProgramIrqMaskTrigger' wq; ] extern \\u01e6^\"",
+    "diagnostic_type": "warning",
+    "tool": "cl.exe",
+    "original_message": "Message: \"d:\\\\zt01-057\\\\AmiChipsetModulePkg\\\\SB\\\\SbInit\\\\SbDxe.c(1928): warning C4013: 'ProgramIrqMaskTrigger' wq; ] extern \\u01e6^\""
+  }
+]
